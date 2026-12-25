@@ -1,0 +1,32 @@
+{
+  "categories": [
+    {
+      "id": "trending",
+      "name": "Trending",
+      "image": "https://i.ibb.co/example1.jpg",
+      "isActive": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "movies",
+      "name": "Movies",
+      "image": "https://i.ibb.co/example2.jpg",
+      "isActive": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "portrait",
+      "name": "Portraits",
+      "image": "https://i.ibb.co/example3.jpg",
+      "isActive": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "anime",
+      "name": "Anime",
+      "image": "https://i.ibb.co/example4.jpg",
+      "isActive": true,
+      "sortOrder": 4
+    }
+  ]
+}
