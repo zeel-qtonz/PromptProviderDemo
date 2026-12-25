@@ -11,7 +11,7 @@
       "id": "movies",
       "name": "Movies",
       "image": "https://i.ibb.co/example2.jpg",
-      "isActive": true,
+      "isActive": false,
       "sortOrder": 2
     },
     {
