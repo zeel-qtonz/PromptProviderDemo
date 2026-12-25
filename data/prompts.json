@@ -21,6 +21,17 @@
       "tags": ["movie", "poster", "cinematic"],
       "isTrending": false,
       "isActive": true
+    },
+    {
+      "id": "prompt_003",
+      "title": "black and white Portrait",
+      "categoryId": "movies",
+      "imageUrl": "https://ibb.co/XZktL0fZ",
+      "prompt": "Close-up black and white portrait of a man use image face reference with messy hair and a rough beard, staring downward with a pensive expression. A single beam of light grazes across his face, leaving the rest in deep shadow, evoking solitude and intensity.",
+      "description": "Close-up black and white portrait of a man",
+      "tags": ["portrait", "black and white"],
+      "isTrending": false,
+      "isActive": true
     }
   ]
 }
