@@ -1,0 +1,26 @@
+{
+  "prompts": [
+    {
+      "id": "prompt_001",
+      "title": "Cinematic Portrait",
+      "categoryId": "trending",
+      "imageUrl": "IMAGE_URL_HERE",
+      "prompt": "Create a highly realistic cinematic portrait with professional lighting, detailed facial features and an ultra realistic background.",
+      "description": "Create a cinematic AI portrait.",
+      "tags": ["cinematic", "portrait", "realistic"],
+      "isTrending": true,
+      "isActive": true
+    },
+    {
+      "id": "prompt_002",
+      "title": "Movie Poster",
+      "categoryId": "movies",
+      "imageUrl": "IMAGE_URL_HERE",
+      "prompt": "Create a dramatic cinematic movie poster with professional color grading and high detail.",
+      "description": "Create a professional movie poster.",
+      "tags": ["movie", "poster", "cinematic"],
+      "isTrending": false,
+      "isActive": true
+    }
+  ]
+}
